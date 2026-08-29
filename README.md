@@ -6,7 +6,7 @@ I am a detail-oriented QA Engineer currently ensuring software stability at **Pu
 
 * 🔭 I’m currently working on **E-Commerce & LMS Automation Projects**.
 * 🌱 I’m currently learning **Advanced CI/CD Pipelines**.
-* 👨‍💻 All of my projects are available at [My Portfolio](https://innovative-digital-portf-8gaku9r.gamma.site/mahmoudsami-qa](https://mahmoud-sami-qa-8gaku9r.gamma.site/)
+* 👨‍💻 All of my projects are available at [My Portfolio](https://mahmoud-sami-qa-8gaku9r.gamma.site/)
 * 📫 How to reach me: **mahmoudsami290@gmail.com**
 
 **🛠 Languages and Tools:**
