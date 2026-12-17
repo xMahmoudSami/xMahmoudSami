@@ -250,7 +250,11 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <br/>
 
-<img src="https://ghchart.rshah.org/3EC6C1/xMahmoudSami" width="98%" alt="GitHub contribution activity graph for xMahmoudSami"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animated GitHub contribution snake for xMahmoudSami" src="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 <br/>
 
