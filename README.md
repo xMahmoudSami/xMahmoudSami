@@ -242,17 +242,18 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/profile-assets/activity-grade.svg" alt="Dynamic GitHub activity grade"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xMahmoudSami&theme=tokyo-night&hide_border=true" width="98%" alt="GitHub contribution activity graph"/>
+
+<br/>
+
+### 🏅 GitHub Activity Grade
+<sub>xMahmoudSami</sub>
+
+<img src="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/profile-assets/activity-grade.svg" alt="GitHub Activity Grade for xMahmoudSami"/>
 
 </div>
 
 <sub>This is a playful **GitHub activity score**, calculated from public profile activity signals (contributions, active days, public repositories, stars/forks, and PRs/issues). It is not a measure of testing ability, code quality, or engineering skill. The scoring formula is documented in the repository workflow.</sub>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xMahmoudSami&theme=tokyo-night&hide_border=true&hide_title=true" width="98%" alt="GitHub contribution activity graph"/>
-
-</div>
 
 ---
 
