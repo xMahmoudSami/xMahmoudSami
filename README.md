@@ -228,12 +228,20 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <div align="center">
 
-<a href="https://github.com/xMahmoudSami">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=xMahmoudSami&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/xMahmoudSami">
-  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=xMahmoudSami&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</a>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/xMahmoudSami">
+        <img src="https://github-readme-stats.vercel.app/api?username=xMahmoudSami&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" width="100%" alt="GitHub statistics"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/xMahmoudSami">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=xMahmoudSami&theme=tokyonight&hide_border=true" width="100%" alt="GitHub contribution streak"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -242,7 +250,7 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xMahmoudSami&theme=tokyo-night&hide_border=true" width="98%" alt="GitHub contribution activity graph"/>
+<img src="https://ghchart.rshah.org/3EC6C1/xMahmoudSami" width="98%" alt="GitHub contribution activity graph for xMahmoudSami"/>
 
 <br/>
 
