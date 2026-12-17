@@ -250,6 +250,10 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <br/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xMahmoudSami&theme=tokyo-night&hide_border=true" width="98%" alt="GitHub contribution activity graph"/>
+
+<br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/output/github-contribution-grid-snake.svg"/>
