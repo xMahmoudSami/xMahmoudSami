@@ -24,8 +24,7 @@
 |  \/  | __ _| |__  _ __ ___  _   _ _   _| | / ___|  __ _ _ __ (_)
 | |\/| |/ _` | '_ \| '_ ` _ \| | | | | | | | \___ \ / _` | '_ \| |
 | |  | | (_| | | | | | | | | |_| | |_| | |  ___) | (_| | | | | |
-|_|  |_|\__,_|_| |_|_| |_| |_|\__,_|\__,_|_| |____/ \__,_|_| |_|_|
-
+|_|  |_|\__,_|_| |_|_| |_| |_|\__,_|\__,_|_| |____/ \__,_|_| |_|
 ```
 
 I'm a Computer Science student at **Faculty of Computers and Information, Menoufia University**, working at the intersection of software quality, development, and infrastructure.
@@ -35,7 +34,7 @@ I’m an **ISTQB Certified Tester** who enjoys more than checking whether a feat
 - 🧪 Software Quality Assurance · Manual, API & Automation Testing
 - ⚙️ Backend validation · Test design · Risk-based thinking
 - ☁️ AWS Academy labs · Cloud Architecture learning · Docker & Kubernetes
-- 💻 Software development · Java · JavaScript · TypeScript
+- 💻 Software development · Java · C# · JavaScript · TypeScript · C++
 - 🎓 Computer Science student · Menoufia University
 
 ---
@@ -46,12 +45,7 @@ I’m an **ISTQB Certified Tester** who enjoys more than checking whether a feat
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1200&color=5B6CF0&center=true&vCenter=true&width=560&lines=Ideas+turned+into+systems.;Systems+challenged+through+testing.;A+few+things+I've+been+building." alt="Projects heading animation"/>
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### ⚔️ DevBattle
-
 **Competitive Coding Platform**
 
 A competitive programming experience built around developer battles, matchmaking, progression, and community features.
@@ -60,11 +54,9 @@ A competitive programming experience built around developer battles, matchmaking
 
 <sub>🔒 Private repository · Project overview only</sub>
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### ❤️ CardioCraft
-
 **Interactive Cardiology Learning Platform**
 
 A medical learning platform with cardiology modules, interactive simulators, question banks, and flashcards.
@@ -73,13 +65,9 @@ A medical learning platform with cardiology modules, interactive simulators, que
 
 [🌐 Explore CardioCraft](https://miecardio.com)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 🎓 Campus Feedback
-
 **Student Feedback Management System**
 
 A containerized system for managing student surveys and reviewing feedback, built with a backend and relational database.
@@ -88,11 +76,9 @@ A containerized system for managing student surveys and reviewing feedback, buil
 
 [↗ View repository](https://github.com/xMahmoudSami/Campus-Feedback)
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### 🏫 Campus Management System
-
 **Smart University Management System**
 
 A JavaFX client with a multithreaded TCP socket server and JDBC-backed relational database.
@@ -101,28 +87,27 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 [↗ View repository](https://github.com/xMahmoudSami/Campus-Management-System)
 
-</td>
-</tr>
-</table>
+---
 
 <details>
 <summary><b>🧰 More from my workshop — other projects & explorations</b></summary>
 
-| Project | What it explores | Visibility |
-|---|---|---|
-| **Astolyx** | AI-powered QA intelligence and regression platform | Private |
-| **Fsoal API Testing** | API automation, assertions, execution logs, and validation reports | [Public repository](https://github.com/xMahmoudSami/Fsoal_API_Testing) |
-| **Advantage Shopping Test Automation** | Selenium WebDriver automation for e-commerce scenarios | [Public repository](https://github.com/xMahmoudSami/Advantage_Shopping_Test_Automation) |
-| **Tavliro** | Personal productivity platform for tasks and workflows | Private |
-| **IMS Portal** | Inventory Management System and Point-of-Sale application | Public |
-| **QA Portfolio** | Quality Assurance engineering portfolio | Private |
-| **ContainerLab** | Docker, Docker Hub, Kubernetes, and GitHub Actions CI/CD practice | [Public repository](https://github.com/xMahmoudSami/ContainerLab) |
-| **AWS Academy Labs** | AWS Academy lab notes and Cloud Architecture learning journey | Private |
+#### Quality Engineering
+- **Fsoal API Testing** — API automation, assertions, execution logs, and validation reports · [Public repository](https://github.com/xMahmoudSami/Fsoal_API_Testing)
+- **Advantage Shopping Test Automation** — Selenium WebDriver automation for e-commerce scenarios · [Public repository](https://github.com/xMahmoudSami/Advantage_Shopping_Test_Automation)
+- **QA Portfolio** — Quality Assurance engineering portfolio · Private
+- **Astolyx** — AI-powered QA intelligence and regression platform · Private
+
+#### Software & Product Engineering
+- **IMS Portal** — Inventory Management System and Point-of-Sale application · [Public repository](https://github.com/xMahmoudSami/IMS-Portal)
+- **Tavliro** — Personal productivity platform for tasks and workflows · Private
+
+#### Cloud & Infrastructure
+- **ContainerLab** — Docker, Docker Hub, Kubernetes, and GitHub Actions CI/CD practice · [Public repository](https://github.com/xMahmoudSami/ContainerLab)
+- **AWS Academy Labs** — AWS Academy lab notes and Cloud Architecture learning journey · Private
 
 <sub>Private projects are described at a high level only. No source code, credentials, or private documentation are exposed here.</sub>
 </details>
-
----
 
 ---
 
@@ -130,53 +115,11 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2200&pause=900&color=3EC6C1&center=true&vCenter=true&width=620&lines=%24+whoami;%24+projects;%24+philosophy;%24+currently-learning" alt="Animated terminal commands"/>
+<img src="./assets/terminal-showcase.gif" width="100%" alt="Animated read-only terminal typing commands and displaying portfolio information"/>
+
+<sub>A read-only terminal simulation — commands and output are animated; nothing is executed.</sub>
 
 </div>
-
-<details>
-<summary><code>$ whoami</code></summary>
-
-```yaml
-name: Mahmoud Sami
-role: DevOps QA Engineer
-also: Software Developer
-education: Faculty of Computers and Information, Menoufia University
-certification: ISTQB Certified Tester
-interests:
-  - Software Quality Assurance
-  - Test Automation
-  - Backend & Systems
-  - Cloud Architecture
-```
-</details>
-
-<details>
-<summary><code>$ projects</code></summary>
-
-- **DevBattle** — Competitive coding platform (private)
-- **CardioCraft** — Interactive cardiology learning platform ([website](https://miecardio.com))
-- **Campus Feedback** — Student feedback management
-- **Campus Management System** — JavaFX client-server application
-- **ContainerLab** — Docker and Kubernetes practice
-
-</details>
-
-<details>
-<summary><code>$ philosophy</code></summary>
-
-> Exhaustive testing is impossible. High-quality outcomes depend on the tester’s analytical thinking, structured risk assessment, and understanding business and user needs beyond just whether code compiles.
-
-**— Mahmoud Sami**
-
-</details>
-
-<details>
-<summary><code>$ currently-learning</code></summary>
-
-`AWS` · `Cloud Architecture` · `DevOps` · `Kubernetes` · `Advanced Test Automation`
-
-</details>
 
 ---
 
@@ -230,10 +173,10 @@ interests:
 <div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=java,js,ts,html,css" alt="Java, JavaScript, TypeScript, HTML and CSS icons"/>
+<img src="https://skillicons.dev/icons?i=java,cs,cpp,js,ts,html,css" alt="Java, C sharp, C plus plus, JavaScript, TypeScript, HTML and CSS icons"/>
 
-### Development
-<img src="https://skillicons.dev/icons?i=react,nodejs,express" alt="React, Node.js and Express icons"/>
+### Development & Frameworks
+<img src="https://skillicons.dev/icons?i=dotnet,cs,react,nodejs,express" alt=".NET, C sharp, React, Node.js and Express icons"/>
 
 ### Quality Engineering
 <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
@@ -254,6 +197,10 @@ interests:
 | Technology | What it is / what I use it for |
 |---|---|
 | Java | Object-oriented programming; used in the Campus Management client-server project. |
+| C# | Programming language used in application development, including the IMS Portal project. |
+| C++ | Programming fundamentals and university coursework. |
+| ASP.NET | .NET web application framework used in the IMS Portal project. |
+| Razor Pages | Page-focused web development model within ASP.NET Core. |
 | JavaScript | Programming language for web applications and backend development. |
 | TypeScript | JavaScript with static typing for more maintainable applications. |
 | HTML5 | Markup language that structures web content. |
