@@ -254,14 +254,6 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/output/github-contribution-grid-snake.svg"/>
-  <img alt="Animated GitHub contribution snake for xMahmoudSami" src="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-<br/>
-
 ### 🏅 GitHub Activity Grade
 <sub>xMahmoudSami</sub>
 
@@ -270,6 +262,12 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 </div>
 
 <sub>This is a playful **GitHub activity score**, calculated from public profile activity signals (contributions, active days, public repositories, stars/forks, and PRs/issues). It is not a measure of testing ability, code quality, or engineering skill. The scoring formula is documented in the repository workflow.</sub>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xMahmoudSami&theme=tokyo-night&hide_border=true&hide_title=true" width="98%" alt="GitHub contribution activity graph"/>
+
+</div>
 
 ---
 
