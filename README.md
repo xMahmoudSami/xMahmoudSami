@@ -237,22 +237,22 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xMahmoudSami&theme=tokyonight" width="98%" alt="GitHub contribution profile details"/>
-
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xMahmoudSami&theme=tokyonight" alt="Top languages by repository"/>
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xMahmoudSami&theme=tokyonight" alt="Top languages by commits"/>
 
-</div>
-
-### 🏅 GitHub Activity Grade
-
-<div align="center">
+<br/>
 
 <img src="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/profile-assets/activity-grade.svg" alt="Dynamic GitHub activity grade"/>
 
 </div>
 
 <sub>This is a playful **GitHub activity score**, calculated from public profile activity signals (contributions, active days, public repositories, stars/forks, and PRs/issues). It is not a measure of testing ability, code quality, or engineering skill. The scoring formula is documented in the repository workflow.</sub>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xMahmoudSami&theme=tokyo-night&hide_border=true&hide_title=true" width="98%" alt="GitHub contribution activity graph"/>
+
+</div>
 
 ---
 
