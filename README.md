@@ -20,11 +20,11 @@
 ## `01 / A little about me`
 
 ```text
- __  __       _                          _   ____              _
-|  \/  | __ _| |__  _ __ ___  _   _ _   _| | / ___|  __ _ _ __ (_)
-| |\/| |/ _` | '_ \| '_ ` _ \| | | | | | | | \___ \ / _` | '_ \| |
-| |  | | (_| | | | | | | | | |_| | |_| | |  ___) | (_| | | | | |
-|_|  |_|\__,_|_| |_|_| |_| |_|\__,_|\__,_|_| |____/ \__,_|_| |_|
+ __  __       _                               _   ____                  _
+|  \/  | __ _| |__  _ __ ___   ___  _   _  __| | / ___|  __ _ _ __ ___ (_)
+| |\/| |/ _` | '_ \| '_ ` _ \ / _ \| | | |/ _` | \___ \ / _` | '_ ` _ \| |
+| |  | | (_| | | | | | | | | | (_) | |_| | (_| |  ___) | (_| | | | | | | |
+|_|  |_|\__,_|_| |_|_| |_| |_|\___/ \__,_|\__,_| |____/ \__,_|_| |_| |_|_|
 ```
 
 I'm a Computer Science student at **Faculty of Computers and Information, Menoufia University**, working at the intersection of software quality, development, and infrastructure.
@@ -50,7 +50,9 @@ I’m an **ISTQB Certified Tester** who enjoys more than checking whether a feat
 
 A competitive programming experience built around developer battles, matchmaking, progression, and community features.
 
-`Full-stack` `Matchmaking` `Community` `AI concepts`
+Performance-tested with k6 across smoke, load, stress, and spike scenarios.
+
+`Full-stack` `Matchmaking` `Community` `AI concepts` `Performance testing`
 
 <sub>🔒 Private repository · Project overview only</sub>
 
@@ -182,6 +184,7 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
+<img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" alt="k6"/>
 
 ### Cloud, DevOps & Infrastructure
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github" alt="AWS, Docker, Kubernetes, GitHub Actions, Git and GitHub icons"/>
@@ -211,6 +214,7 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 | Selenium | Browser automation for end-to-end UI testing. |
 | Postman | API exploration, validation, and automated API checks. |
 | Jira | Issue tracking, test/bug workflow, and project management. |
+| k6 | Load and performance testing; used for smoke, load, stress, and spike tests on DevBattle. |
 | AWS | Cloud platform; currently explored through AWS Academy labs and cloud learning. |
 | Docker | Containerization and repeatable application environments. |
 | Kubernetes | Container orchestration; hands-on learning and practice. |
@@ -254,14 +258,23 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <br/>
 
-### 🏅 GitHub Activity Grade
+### 🏅 Activity Grade & Skill Radar
 <sub>xMahmoudSami</sub>
 
-<img src="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/profile-assets/activity-grade.svg" alt="GitHub Activity Grade for xMahmoudSami"/>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/xMahmoudSami/xMahmoudSami/profile-assets/activity-grade.svg" width="100%" alt="GitHub Activity Grade for xMahmoudSami"/>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://quickchart.io/chart?c=%7Btype%3A%27radar%27%2Cdata%3A%7Blabels%3A%5B%5B%27Manual%20%26%27%2C%27Test%20Design%27%5D%2C%5B%27API%27%2C%27Testing%27%5D%2C%5B%27Test%27%2C%27Automation%27%5D%2C%5B%27Performance%27%2C%27Testing%27%5D%2C%5B%27Backend%27%2C%27%26%20Databases%27%5D%2C%27Frontend%27%2C%5B%27Cloud%27%2C%27%26%20DevOps%27%5D%2C%5B%27Documentation%27%2C%27%26%20Detail%27%5D%5D%2Cdatasets%3A%5B%7Bdata%3A%5B90%2C80%2C75%2C80%2C80%2C70%2C55%2C90%5D%2CbackgroundColor%3A%27rgba%2862%2C198%2C193%2C0.30%29%27%2CborderColor%3A%27%233EC6C1%27%2CborderWidth%3A4%2CpointBackgroundColor%3A%27%235B6CF0%27%2CpointBorderColor%3A%27%235B6CF0%27%2CpointRadius%3A5%7D%5D%7D%2Coptions%3A%7Blegend%3A%7Bdisplay%3Afalse%7D%2Ctitle%3A%7Bdisplay%3Atrue%2Ctext%3A%27SKILL%20RADAR%27%2CfontColor%3A%27%23F1EAE3%27%2CfontSize%3A26%2Cpadding%3A10%7D%2Clayout%3A%7Bpadding%3A%7Bleft%3A10%2Cright%3A10%2Ctop%3A0%2Cbottom%3A10%7D%7D%2Cscale%3A%7Bticks%3A%7Bdisplay%3Afalse%2Cmin%3A0%2Cmax%3A100%2CstepSize%3A25%7D%2CgridLines%3A%7Bcolor%3A%27rgba%28169%2C177%2C214%2C0.28%29%27%7D%2CangleLines%3A%7Bcolor%3A%27rgba%28169%2C177%2C214%2C0.28%29%27%7D%2CpointLabels%3A%7BfontColor%3A%27%23C9D1F0%27%2CfontSize%3A23%7D%7D%7D%7D&w=720&h=465&bkg=%23191b30&v=2" width="100%" alt="Skill radar: manual and test design, API testing, test automation, performance testing, backend and databases, frontend, cloud and DevOps, documentation and attention to detail"/>
+    </td>
+  </tr>
+</table>
 
 </div>
 
-<sub>This is a playful **GitHub activity score**, calculated from public profile activity signals (contributions, active days, public repositories, stars/forks, and PRs/issues). It is not a measure of testing ability, code quality, or engineering skill. The scoring formula is documented in the repository workflow.</sub>
+<sub>The **Activity Grade** is a playful score calculated from public profile activity signals (contributions, active days, public repositories, stars/forks, and PRs/issues); the formula is documented in the repository workflow. The **Skill Radar** shows self-assessed focus areas. Neither is a formal rating or a measure of testing ability, code quality, or engineering skill.</sub>
 
 ---
 
