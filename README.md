@@ -186,11 +186,18 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"/>
 <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" alt="k6"/>
 
+### Cloud Providers
+<img src="https://skillicons.dev/icons?i=aws,gcp" alt="AWS and Google Cloud Platform icons"/>
+
 ### Cloud, DevOps & Infrastructure
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github" alt="AWS, Docker, Kubernetes, GitHub Actions, Git and GitHub icons"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,github" alt="Docker, Kubernetes, GitHub Actions, Git and GitHub icons"/>
 
 ### Data & Backend Services
-<img src="https://skillicons.dev/icons?i=postgres,firebase" alt="PostgreSQL and Firebase icons"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,supabase" alt="PostgreSQL, MySQL, Firebase and Supabase icons"/>
+<br/>
+<img src="https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black" alt="Neon"/>
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server"/>
+<img src="https://img.shields.io/badge/Oracle%20Database-F80000?style=for-the-badge" alt="Oracle Database"/>
 
 </div>
 
@@ -215,14 +222,20 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 | Postman | API exploration, validation, and automated API checks. |
 | Jira | Issue tracking, test/bug workflow, and project management. |
 | k6 | Load and performance testing; used for smoke, load, stress, and spike tests on DevBattle. |
-| AWS | Cloud platform; currently explored through AWS Academy labs and cloud learning. |
+| AWS | Cloud services provider; used hands-on, alongside AWS Academy labs and Cloud Architecture learning. |
+| GCP | Google Cloud Platform; cloud services provider. |
 | Docker | Containerization and repeatable application environments. |
 | Kubernetes | Container orchestration; hands-on learning and practice. |
 | GitHub Actions | Workflow automation and CI/CD pipelines. |
 | Git | Distributed version control. |
 | GitHub | Repository hosting and collaboration platform. |
 | PostgreSQL | Relational database used in backend applications. |
+| MySQL | Relational database used in backend applications. |
+| SQL Server | Microsoft relational database server. |
+| Oracle Database | Oracle relational database, queried with SQL. |
 | Firebase | Backend platform, including authentication and database services. |
+| Neon | Serverless PostgreSQL platform used as a managed database. |
+| Supabase | Open-source Postgres-based backend platform (database, auth, storage); exploring it as a Firebase alternative. |
 
 </details>
 
@@ -251,11 +264,8 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xMahmoudSami&theme=tokyonight" width="100%" alt="Top languages by repository"/>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xMahmoudSami&theme=tokyonight" width="100%" alt="Top languages by commits"/>
+    <td align="center">
+      <img src="./assets/test-report.svg" width="100%" alt="Test report for the profile: six of eight checks passed (full-stack development, API and UI automation, k6 performance testing, risk-based test design, documentation, Docker and CI/CD), cloud and DevOps still running, exhaustive testing skipped, none failed"/>
     </td>
   </tr>
 </table>
