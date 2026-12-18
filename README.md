@@ -249,12 +249,16 @@ A JavaFX client with a multithreaded TCP socket server and JDBC-backed relationa
 
 <br/>
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xMahmoudSami&theme=tokyonight" alt="Top languages by repository"/>
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xMahmoudSami&theme=tokyonight" alt="Top languages by commits"/>
-
-<br/>
-
-<img src="https://fabianocouto-activity-graph.vercel.app/graph?username=xMahmoudSami&theme=tokyo-night&hide_border=true" width="98%" alt="GitHub contribution activity graph"/>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xMahmoudSami&theme=tokyonight" width="100%" alt="Top languages by repository"/>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xMahmoudSami&theme=tokyonight" width="100%" alt="Top languages by commits"/>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
