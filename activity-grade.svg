@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="465" viewBox="0 0 720 465" role="img" aria-labelledby="title desc">
+  <title id="title">xMahmoudSami GitHub Activity Grade: C+</title>
+  <desc id="desc">A transparent activity score based on public GitHub profile metrics, not code quality.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#211E39"/><stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3EC6C1"/><stop offset="100%" stop-color="#5B6CF0"/>
+    </linearGradient>
+    <linearGradient id="grade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3EC6C1"/><stop offset="100%" stop-color="#5B6CF0"/>
+    </linearGradient>
+    <style>
+      .title{font:700 21px Arial,sans-serif;fill:#F1EAE3}
+      .muted{font:12px Arial,sans-serif;fill:#A9A6C3}
+      .label{font:14px Arial,sans-serif;fill:#E4E1F0}
+      .value{font:12px Arial,sans-serif;fill:#A9DCD8}
+      .grade{font:700 54px Arial,sans-serif;fill:#F1EAE3}
+      .score{font:700 15px Arial,sans-serif;fill:#3EC6C1}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="718" height="463" rx="18" fill="url(#bg)" stroke="#45415F"/>
+  <text x="34" y="43" class="title">GITHUB ACTIVITY INDEX</text>
+  <text x="34" y="65" class="muted">@xMahmoudSami · rolling contribution year</text>
+  <rect x="535" y="27" width="150" height="118" rx="14" fill="#292641" stroke="#514B78"/>
+  <text x="610" y="52" text-anchor="middle" class="muted">ACTIVITY GRADE</text>
+  <text x="610" y="111" text-anchor="middle" class="grade">C+</text>
+  <text x="610" y="132" text-anchor="middle" class="score">50 / 100</text>
+  
+    <text x="44" y="220" class="label">Contribution activity</text>
+    <rect x="270" y="207" width="300" height="10" rx="5" fill="#25233D"/>
+    <rect x="270" y="207" width="251" height="10" rx="5" fill="url(#bar)"/>
+    <text x="592" y="217" class="value">29/35</text>
+    <text x="44" y="263" class="label">Active days</text>
+    <rect x="270" y="250" width="300" height="10" rx="5" fill="#25233D"/>
+    <rect x="270" y="250" width="140" height="10" rx="5" fill="url(#bar)"/>
+    <text x="592" y="260" class="value">5/10</text>
+    <text x="44" y="306" class="label">Public repositories</text>
+    <rect x="270" y="293" width="300" height="10" rx="5" fill="#25233D"/>
+    <rect x="270" y="293" width="140" height="10" rx="5" fill="url(#bar)"/>
+    <text x="592" y="303" class="value">9/20</text>
+    <text x="44" y="349" class="label">Stars &amp; forks</text>
+    <rect x="270" y="336" width="300" height="10" rx="5" fill="#25233D"/>
+    <rect x="270" y="336" width="96" height="10" rx="5" fill="url(#bar)"/>
+    <text x="592" y="346" class="value">6/20</text>
+    <text x="44" y="392" class="label">PR &amp; issue activity</text>
+    <rect x="270" y="379" width="300" height="10" rx="5" fill="#25233D"/>
+    <rect x="270" y="379" width="0" height="10" rx="5" fill="url(#bar)"/>
+    <text x="592" y="389" class="value">0/15</text>
+  <line x1="34" y1="424" x2="686" y2="424" stroke="#45415F"/>
+  <text x="34" y="445" class="muted">Based on public GitHub activity signals · Not a code-quality or skill rating</text>
+</svg>
